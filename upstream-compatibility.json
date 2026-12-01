@@ -2,5 +2,5 @@
   "schemaVersion": 1,
   "repository": "moby/buildkit",
   "frontendVersion": "1.29.0",
-  "sourceCommit": "f5b59a1f2fb25a0cb7072c398cab9aed7835da4e"
+  "sourceCommit": "f55949dea4f03bb9d85b73e9afc9a609291289db"
 }

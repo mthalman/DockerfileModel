@@ -1,0 +1,11 @@
+{
+  "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L9-L9",
+  "instructionType": "ONBUILD",
+  "inputBase64": "T05CVUlMRCBFTlYgLS11bnNldCBGT08K",
+  "escapeCharacter": "\\",
+  "expectedParse": "accept",
+  "sourcePath": "frontend/dockerfile/parser/testfiles/unset/Dockerfile",
+  "startLine": 9,
+  "endLine": 9,
+  "inputSha256": "c3b32ba2a78d90eb82c9dfe8f6b5a21d1f561ea079d2a85de3c46ce2d4e02d64"
+}

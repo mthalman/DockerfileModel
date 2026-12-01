@@ -1,10 +1,10 @@
 # BuildKit parser corpus attribution
 
-Source: https://github.com/moby/buildkit/tree/f5b59a1f2fb25a0cb7072c398cab9aed7835da4e/frontend/dockerfile/parser
+Source: https://github.com/moby/buildkit/tree/f55949dea4f03bb9d85b73e9afc9a609291289db/frontend/dockerfile/parser
 
-Dockerfile frontend release: dockerfile/1.28.0
+Dockerfile frontend release: dockerfile/1.29.0
 
-BuildKit source commit: f5b59a1f2fb25a0cb7072c398cab9aed7835da4e
+BuildKit source commit: f55949dea4f03bb9d85b73e9afc9a609291289db
 
 Upstream material is distributed under the preserved Apache License 2.0 in LICENSE.
 No applicable upstream NOTICE or parser-subtree license override was found at this pin.

@@ -1,0 +1,11 @@
+{
+  "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L6-L6",
+  "instructionType": "LABEL",
+  "inputBase64": "TEFCRUwgLS11bnNldD1mYWxzZSBmb289YmFyCg==",
+  "escapeCharacter": "\\",
+  "expectedParse": "accept",
+  "sourcePath": "frontend/dockerfile/parser/testfiles/unset/Dockerfile",
+  "startLine": 6,
+  "endLine": 6,
+  "inputSha256": "926b3ec77773337dd117c5b0d0aaaf34bd8df930a26162be9b360dd087824321"
+}

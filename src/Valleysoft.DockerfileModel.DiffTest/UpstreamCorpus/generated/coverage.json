@@ -1430,6 +1430,34 @@
       ]
     },
     {
+      "path": "frontend/dockerfile/parser/testfiles/unset/Dockerfile",
+      "kind": "positive",
+      "sha256": "522cfee02023da77cb110f9d966d8c15c0ee65af83d2fa8f3f5f941711f68b98",
+      "caseIds": [
+        "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L1-L1",
+        "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L2-L2",
+        "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L3-L3",
+        "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L4-L4",
+        "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L5-L5",
+        "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L6-L6",
+        "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L7-L7",
+        "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L8-L8",
+        "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L9-L9"
+      ],
+      "exclusions": []
+    },
+    {
+      "path": "frontend/dockerfile/parser/testfiles/unset/result",
+      "kind": "positive-ast-golden",
+      "sha256": "7f72ad20ac58bffdea718b3183bb9a6aea39fffa52ee2dbd9d3136e91c2fccaf",
+      "caseIds": [],
+      "exclusions": [
+        {
+          "reason": "Validation artifact: compared exactly to AST.Dump() plus newline; not an instruction input."
+        }
+      ]
+    },
+    {
       "path": "frontend/dockerfile/parser/testfiles/weechat/Dockerfile",
       "kind": "positive",
       "sha256": "418c0206f9fe95a1204a2077d00d70ddbff13808e88474dc0f0128c7f9eb9083",

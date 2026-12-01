@@ -72,11 +72,15 @@ BuildKit backend releases, labs, or moving tags. The initial frontend 1.27.0
 resolves to `dddd5621af04ea57823085c93a063383f71d3173`; the Go module's v0.33.0
 is another tag at that same commit.
 
-The current frontend 1.28.0 resolves to
+Frontend 1.28.0 resolves to
 `f5b59a1f2fb25a0cb7072c398cab9aed7835da4e`, also tagged as BuildKit v0.34.1.
 Its parser fixtures and imported instruction cases are unchanged from the
 initial pin. See the [frontend review](../../docs/dockerfile-compatibility.md#frontend-1280-review)
 for behavior changes outside the imported corpus.
+
+Frontend 1.29.0 resolves to `f55949dea4f03bb9d85b73e9afc9a609291289db`,
+also tagged as BuildKit v0.35.0. Its new parser fixture covers `--unset`
+syntax, which is not enabled in the stable frontend.
 
 After reviewing the selected release, resolve its tag to the exact commit and
 edit the root compatibility metadata. In this directory, run
@@ -95,9 +99,9 @@ automatically. No case is excluded because C# or Lean currently rejects it.
 
 ## Extraction and coverage boundaries
 
-The initial pin contains **33 positive fixture directories**, four negative
+The 1.29.0 pin contains **34 positive fixture directories**, four negative
 fixture directories, one line-metadata fixture, and 19 Go test functions in five
-test files. The importer produces **290 instruction cases: 288 accept and two
+test files. The importer produces **299 instruction cases: 297 accept and two
 reject**. These counts describe this pin, not permanent selection limits.
 
 Positive files must parse with BuildKit and match their checked-in

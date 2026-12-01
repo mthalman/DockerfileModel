@@ -1,0 +1,11 @@
+{
+  "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L8-L8",
+  "instructionType": "VOLUME",
+  "inputBase64": "Vk9MVU1FIC0tdW5zZXQgWyIvZm9vIiwgIi9iYXIiXQo=",
+  "escapeCharacter": "\\",
+  "expectedParse": "accept",
+  "sourcePath": "frontend/dockerfile/parser/testfiles/unset/Dockerfile",
+  "startLine": 8,
+  "endLine": 8,
+  "inputSha256": "d15a399649d7b1911a6c44c21c395ff6cebabd5c6b24d95490d6eb54c8554b5c"
+}

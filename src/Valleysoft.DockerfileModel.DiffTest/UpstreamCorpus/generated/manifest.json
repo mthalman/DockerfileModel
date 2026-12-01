@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "repository": "moby/buildkit",
-  "frontendVersion": "1.28.0",
-  "sourceCommit": "f5b59a1f2fb25a0cb7072c398cab9aed7835da4e",
-  "importerGoModSha256": "a2cd6b3fa6465396627634b4b97982c5f71d9385986505b18f7cfa1cac1675aa",
-  "importerGoSumSha256": "a8dbc80e4a00a22e0ca53d83f2497357de1542e5772b06c9f7088bb88b3f8b68",
+  "frontendVersion": "1.29.0",
+  "sourceCommit": "f55949dea4f03bb9d85b73e9afc9a609291289db",
+  "importerGoModSha256": "a57d9f2176ad4547b5cac9928a08bf04c5ecf8ed03b53471cbb236fb134929e0",
+  "importerGoSumSha256": "3ff3305ce670f1eb6fdd6c858e94f1ccf4b1649ea8397a08533fdff2a1c0970b",
   "files": [
     {
       "path": ".gitattributes",
@@ -12,7 +12,7 @@
     },
     {
       "path": "ATTRIBUTION.md",
-      "sha256": "f578c8167a71996f34592c136cd423db82c0dcade555195d3fb9ae8d4537f0aa"
+      "sha256": "c1d91df02fe9db94fa83cbf1eda3e62f4c2b041c5791b88c13f27331b9175a67"
     },
     {
       "path": "LICENSE",
@@ -175,6 +175,10 @@
       "sha256": "f66bc4a667b8dcc2de537f61bd904f562151da89f548aef3e49be3ee7bd48d6b"
     },
     {
+      "path": "cases/1c01b81d6c025e5c.json",
+      "sha256": "0d11860a18e3aba58f85ac7cc7d804ca80d465a8e8254eb14689a6cb9de1a61a"
+    },
+    {
       "path": "cases/1c79664601e98b3b.json",
       "sha256": "9840fbc8f419f91bc4b294632e364532d76deed6078ea873fa45b2689869ca35"
     },
@@ -197,6 +201,10 @@
     {
       "path": "cases/2196c2bef8f628a9.json",
       "sha256": "52e863114445ee56391db58180b17f45bd05de831599d5295c98c30c44ab5309"
+    },
+    {
+      "path": "cases/21ceef2040bef836.json",
+      "sha256": "923741f61d1c09529ae78ec4b680b7dff865048056678df6abf12454124a766e"
     },
     {
       "path": "cases/22cf84ac78d19c5a.json",
@@ -387,6 +395,10 @@
       "sha256": "5f33b9e53fde5f14dae2132246abe5721706ee7bcbd3d1c43b4bedfba3c21035"
     },
     {
+      "path": "cases/4dcf16264da2b05e.json",
+      "sha256": "5a188a078f1b222e9208ae1449e996e3840aee7fe37b54ceda3d29c96f89815d"
+    },
+    {
       "path": "cases/4dd3f824ed8f68e5.json",
       "sha256": "a8a50535d5ca4ea355cf8a8302e0dbb82cc4a5b7b85a4699d7323400a71c11bb"
     },
@@ -479,8 +491,16 @@
       "sha256": "9c8cbb6b1ed3766e7b8d713dd7b27e750d817e7ca620d57116ece34243789f6a"
     },
     {
+      "path": "cases/5e5395e24945e48f.json",
+      "sha256": "a53c55d41def12bc65ca8de12370cce78d50a29d3db75b5b2ce26f8319b94218"
+    },
+    {
       "path": "cases/60296d9f4a4ba259.json",
       "sha256": "8f065a1064e263a8133ff6ff4f838c5bda8ca501d2627d251aac21d6de36ac89"
+    },
+    {
+      "path": "cases/61efeefff86b6d47.json",
+      "sha256": "eb4d082987062544705dd43e2b86ab7a51ea058fd4e4d735714fbbc0ca02f85e"
     },
     {
       "path": "cases/63eeca73d6082c13.json",
@@ -703,6 +723,10 @@
       "sha256": "31ef3086186714c9c4feed5c94e79f5a9207045f6e90d7624bdedcbcb5e707b5"
     },
     {
+      "path": "cases/9623fc2447aa5886.json",
+      "sha256": "a4fac59d8fe0d02b8b5c0e70818968f5af1aaefda357cfe74fa3e9456946e81c"
+    },
+    {
       "path": "cases/96ce35e57958d441.json",
       "sha256": "0f6f8bbad7c0a4521dc9931464b38f0d2ffff44379fcaa78a2498c71ae6ece84"
     },
@@ -911,6 +935,10 @@
       "sha256": "52dc777cac03caba6937aceeda23a18486cd9047ab5dc26da707dbe779d8cfe3"
     },
     {
+      "path": "cases/c9ebd15ad229ef8a.json",
+      "sha256": "0351c9701a7dba430763019fb6f80429c6130f4164f9776b72ed7777c6e71c3f"
+    },
+    {
       "path": "cases/c9fc9f332b5e83ac.json",
       "sha256": "cfae59d227aa93dfc00a365a74d50fa04100763360ee941cfdb7e03fb809d37f"
     },
@@ -1115,6 +1143,10 @@
       "sha256": "3c188c47ee1e6bafd643950ae06eb983ce5f28776d8201959bf07be19a974e5c"
     },
     {
+      "path": "cases/f5b60996ec725821.json",
+      "sha256": "92bf690ca440842b4b70c64959200bcc0a53e30d5edd93a41b936bcccaedd1e9"
+    },
+    {
       "path": "cases/f5df41609fc2075b.json",
       "sha256": "ff5a59344b1b9c2e7fdf0d94043927e305bd0c69ec875a2e0b9091a042f95739"
     },
@@ -1171,6 +1203,10 @@
       "sha256": "3be865dfd4d8b97bc4b98f4465b235616feff10f6e9f6ea9e693947b50ac83ac"
     },
     {
+      "path": "cases/fdfa93d723ed68be.json",
+      "sha256": "2b50fccad9efdd58e143e650a8482a2a2ffc0325800f2e9054ab4d41aa822e96"
+    },
+    {
       "path": "cases/fe11038387e8cb7e.json",
       "sha256": "f6232ced01cbf86c6a9af2a67f68cc98d971017bdde65d7b9e46b933a604cf9d"
     },
@@ -1180,7 +1216,7 @@
     },
     {
       "path": "coverage.json",
-      "sha256": "4c92db4867b04e5b1202a5314df19dbd4669e7c2acf2079a9042194f35b85f98"
+      "sha256": "8c6cac6e2e249e5de47a340712e6e0546a5bb6a4c72e28a46457a6f3c645626a"
     },
     {
       "path": "sources/043bc0be8692a4d5.source",
@@ -1391,6 +1427,10 @@
       "sha256": "bc104a55f98ed12dee3739704a63e7bda6258e6e84abc369a6478c5637e264cd"
     },
     {
+      "path": "sources/b895f160fee4e485.source",
+      "sha256": "522cfee02023da77cb110f9d966d8c15c0ee65af83d2fa8f3f5f941711f68b98"
+    },
+    {
       "path": "sources/bd8fae38b20bcdc7.source",
       "sha256": "ae23e529393cf7111bd1de55a10a90d0769e1563c407593824525f476796f086"
     },
@@ -1475,6 +1515,10 @@
       "sha256": "e0695602f19bda31decb3b420143da9c5b51751db6fcb8a49690b9617230a710"
     },
     {
+      "path": "sources/f55c5585fe21a68f.source",
+      "sha256": "7f72ad20ac58bffdea718b3183bb9a6aea39fffa52ee2dbd9d3136e91c2fccaf"
+    },
+    {
       "path": "sources/f9b20d7b8991f300.source",
       "sha256": "7ee4baa6e47592e2d26fe36dfc0606cf22ae16e9c03e8894447d8aa79f16e1d0"
     },
@@ -1494,6 +1538,6 @@
   "importer": {
     "schemaVersion": 1,
     "path": "tools/BuildKitCorpus",
-    "buildkitModuleVersion": "v0.34.1"
+    "buildkitModuleVersion": "v0.35.0"
   }
 }
