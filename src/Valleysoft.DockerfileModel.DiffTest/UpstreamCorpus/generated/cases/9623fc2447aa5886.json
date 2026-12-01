@@ -1,0 +1,11 @@
+{
+  "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L5-L5",
+  "instructionType": "LABEL",
+  "inputBase64": "TEFCRUwgLS11bnNldCBmb28gYmFyLmJhego=",
+  "escapeCharacter": "\\",
+  "expectedParse": "accept",
+  "sourcePath": "frontend/dockerfile/parser/testfiles/unset/Dockerfile",
+  "startLine": 5,
+  "endLine": 5,
+  "inputSha256": "298738c71c9de8db47a1afb2e3ff4a165d7fa04ef1f59115053f91f42d717875"
+}

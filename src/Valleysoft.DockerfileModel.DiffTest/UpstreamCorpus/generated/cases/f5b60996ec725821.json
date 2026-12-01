@@ -1,0 +1,11 @@
+{
+  "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L1-L1",
+  "instructionType": "FROM",
+  "inputBase64": "RlJPTSBidXN5Ym94Cg==",
+  "escapeCharacter": "\\",
+  "expectedParse": "accept",
+  "sourcePath": "frontend/dockerfile/parser/testfiles/unset/Dockerfile",
+  "startLine": 1,
+  "endLine": 1,
+  "inputSha256": "bd6eb7cda7ad09a623e33e656ea3d9cc9f9d6fca40fb80b26c15b4638d2025b3"
+}

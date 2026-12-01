@@ -65,6 +65,22 @@ release packaging changes affect build execution rather than Dockerfile
 parsing. These distinctions remain compatibility limitations, not newly
 implemented behavior.
 
+### Frontend 1.29.0 changes
+
+The upstream low-level parser adds `--unset` handling for ENV and LABEL and
+adds a fixture covering that syntax, VOLUME `--unset`, and ONBUILD. BuildKit's
+typed `--unset` and FROM `--reset` features are gated to labs builds; they are
+not part of the stable frontend compatibility commitment. The importer still
+includes the low-level fixture, so parser differences are tracked explicitly.
+VOLUME `--unset` is treated as an operand rather than a typed flag; matching
+the corpus token representation does not imply support for its labs semantics.
+
+The stable frontend now rejects unknown flags on ARG and STOPSIGNAL in its
+typed instruction layer. Its other changes include build-time ONBUILD control,
+Git command tracing, secret-name linting, and fixes to COPY ownership and
+EXPOSE history. This library does not promise the same typed validation for
+unknown STOPSIGNAL flags. Build execution and linting are outside its scope.
+
 ## What the upstream corpus checks
 
 The Go importer uses the pinned upstream parser to validate its file-based

@@ -1,0 +1,11 @@
+{
+  "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L3-L3",
+  "instructionType": "ENV",
+  "inputBase64": "RU5WIC0tdW5zZXQ9dHJ1ZSBGT08K",
+  "escapeCharacter": "\\",
+  "expectedParse": "accept",
+  "sourcePath": "frontend/dockerfile/parser/testfiles/unset/Dockerfile",
+  "startLine": 3,
+  "endLine": 3,
+  "inputSha256": "6c9e754861bdd18ab49aa5786c3362f525cb6aafa0e90b8e88f158b137b2a398"
+}

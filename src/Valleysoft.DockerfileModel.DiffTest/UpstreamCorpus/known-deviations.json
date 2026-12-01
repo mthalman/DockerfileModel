@@ -19,5 +19,47 @@
     "outcomeSignature": "16da17f3f3c793aa5a0094a77b9e12453699d89ffea22ad9bee3b9c8a47c0859",
     "issue": "https://github.com/mthalman/DockerfileModel/issues/389",
     "reason": "C# now rejects empty HEALTHCHECK CMD through the typed parser, while the upstream low-level parser accepts it; the remaining C#/Lean difference is the rejection outcome signature."
+  },
+  {
+    "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L2-L2",
+    "inputSha256": "fc2211346cbd67ac1bbd13c2359fd3ccb4a4ef43f9449011dd9b888af24a2fe6",
+    "outcomeSignature": "16da17f3f3c793aa5a0094a77b9e12453699d89ffea22ad9bee3b9c8a47c0859",
+    "issue": "https://github.com/mthalman/DockerfileModel/issues/444",
+    "reason": "Both adapters reject labs-only ENV --unset; the upstream low-level parser accepts it but the stable typed instruction layer rejects the flag."
+  },
+  {
+    "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L3-L3",
+    "inputSha256": "6c9e754861bdd18ab49aa5786c3362f525cb6aafa0e90b8e88f158b137b2a398",
+    "outcomeSignature": "16da17f3f3c793aa5a0094a77b9e12453699d89ffea22ad9bee3b9c8a47c0859",
+    "issue": "https://github.com/mthalman/DockerfileModel/issues/444",
+    "reason": "Both adapters reject labs-only ENV --unset; the upstream low-level parser accepts it but the stable typed instruction layer rejects the flag."
+  },
+  {
+    "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L4-L4",
+    "inputSha256": "f5d379c371b9b7724fcce5b8e7be36510b90ddd0d0f2c35c570783657fa85ed2",
+    "outcomeSignature": "16da17f3f3c793aa5a0094a77b9e12453699d89ffea22ad9bee3b9c8a47c0859",
+    "issue": "https://github.com/mthalman/DockerfileModel/issues/444",
+    "reason": "Both adapters reject labs-only ENV --unset=false; the upstream low-level parser accepts it but the stable typed instruction layer rejects the flag."
+  },
+  {
+    "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L5-L5",
+    "inputSha256": "298738c71c9de8db47a1afb2e3ff4a165d7fa04ef1f59115053f91f42d717875",
+    "outcomeSignature": "16da17f3f3c793aa5a0094a77b9e12453699d89ffea22ad9bee3b9c8a47c0859",
+    "issue": "https://github.com/mthalman/DockerfileModel/issues/444",
+    "reason": "Both adapters reject labs-only LABEL --unset; the upstream low-level parser accepts it but the stable typed instruction layer rejects the flag."
+  },
+  {
+    "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L6-L6",
+    "inputSha256": "926b3ec77773337dd117c5b0d0aaaf34bd8df930a26162be9b360dd087824321",
+    "outcomeSignature": "16da17f3f3c793aa5a0094a77b9e12453699d89ffea22ad9bee3b9c8a47c0859",
+    "issue": "https://github.com/mthalman/DockerfileModel/issues/444",
+    "reason": "Both adapters reject labs-only LABEL --unset=false; the upstream low-level parser accepts it but the stable typed instruction layer rejects the flag."
+  },
+  {
+    "id": "frontend/dockerfile/parser/testfiles/unset/Dockerfile#L9-L9",
+    "inputSha256": "c3b32ba2a78d90eb82c9dfe8f6b5a21d1f561ea079d2a85de3c46ce2d4e02d64",
+    "outcomeSignature": "16da17f3f3c793aa5a0094a77b9e12453699d89ffea22ad9bee3b9c8a47c0859",
+    "issue": "https://github.com/mthalman/DockerfileModel/issues/444",
+    "reason": "Both adapters reject the labs-only ENV --unset trigger, while the upstream low-level parser accepts it. The stable typed instruction layer accepts the outer ONBUILD instruction."
   }
 ]
